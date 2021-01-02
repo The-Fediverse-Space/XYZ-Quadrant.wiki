@@ -1,0 +1,1 @@
+© Copyright 2020 Fight Big Tech. All Rights Reserved. By using our site you agree to our [Term of Service](https://fightbig.tech/terms-and-conditions.html).
