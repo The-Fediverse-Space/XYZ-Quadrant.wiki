@@ -1,1 +1,1 @@
-Welcome to the XYZ-Quadrant wiki!
+# Welcome to the XYZ Quadrant wiki!
